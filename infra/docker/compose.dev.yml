@@ -40,7 +40,7 @@ services:
       retries: 10
 
   garage:
-    image: dxflrs/garage:v2.3.0
+    image: dxflrs/garage:v2.6.0
     container_name: mikke-garage
     command: [ "/garage", "server", "--single-node", "--default-bucket" ]
     environment:
